@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+.Inicio {
+    background-color: #631D3F;
+    padding: 12px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.Inicio-Conteudo {
+    background-color: #FFEC8E;
+    color: #631D3F;
+    width: 100%;
+    min-height: 420px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 20px;
+}
+
+.Inicio h1 {
+    font-family: "DynaPuff", system-ui;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+}
+
+.Inicio-Conteudo p {
+    font-family: "Bree Serif", serif;
+    font-size: 25px;
+    margin-top: 20px;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+}
+
+.Botoes-Inicio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 55px;
+}
+
+.Botao {
+    font-family: "Bree Serif", serif;
+    background-color: #631D3F;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    width: 190px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+.Botao:hover {
+    background-color: #631D3F;
+    transform: scale(1.05);
+}
+
+.Botao span {
+    background-color: white;
+    color:#631D3F;
+    border-radius: 10px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Secao {
+    background-color: #631D3F;
+    padding: 100px;
+}
+
+.Secao h2 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.Sobre {
+    min-height: 400px;
+}
+
+.Sobre-Conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.Sobre-Texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.Sobre-Texto h2 {
+    font-family: "DynaPuff", system-ui;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+    margin-bottom: 20px;
+}
+
+.Sobre-Texto p {
+    font-family: "Bree Serif", serif;
+    color: white;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.Sobre-Foto {
+    background-color: #FFEC8E;
+    padding: 15px;
+    border-radius: 25px;
+    width: 45%;
+    max-width: 430px;
+}
+
+.Sobre-Foto img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.Resume {
+    text-align: center;
+}
+
+.Ferramentas {
+    background-color:#FFEC8E;
+    border-radius: 25px;
+    padding: 60px 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+h2{
+    font-family: "DynaPuff", system-ui;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+}
+
+.Ferramenta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.Ferramenta img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.Ferramenta p {
+    font-family: "Bree Serif", serif;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+    font-size: 15px;
+    text-align: center;
+}
+
+.Projetos{
+    text-align: center;
+}
+
+.Projetos-Container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px 30px;
+}
+
+.Projeto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.Projeto-Imagem{
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    border-radius: 5px;
+  
+}
+
+.Projeto-Imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s; 
+}
+
+.Projeto h3 {
+    font-family: "Bree Serif", serif;
+    color: white;
+    text-shadow: 3px 3px 3px #777;
+}
+
+.Projeto a {
+    color: #FFEC8E;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.Projeto a:hover {
+    text-decoration: underline;
+}
+
+.Projeto p {
+    font-family: "Bree Serif", serif;
+    color: white;
+    font-size: 14px;
+    max-width: 300px;
+}
+
+@media screen and (max-width: 900px) {
+    .Inicio{
+        min-height: 80vh;
+    }
+
+    .Inicio-Conteudo{
+        min-height: 42px;
+    }
+
+    .Inicio h1{
+        font-size: 42px;
+    }
+
+    .Secao{
+        padding: 30px;
+    }
+
+    .Sobre-Conteudo{
+        gap: 205px;
+    }
+
+    .Sobre-Foto{
+       height: 220px;
+    }
+
+    .Ferramentas{
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px 20px;
+    }
+
+}
+
+@media screen and (max-width: 1280px) {
+    .Inicio{
+        min-height: 100vh;
+        padding: 0 12px 12px;
+    }
+
+    .Inicio-Conteudo{
+        min-height: 0;
+        padding: 30px 15px;
+        border-radius: 0 0 25px 25px;
+    }
+
+    .Inicio h1{
+        font-size: 32px;
+    }
+
+    .Inicio-Conteudo p{
+        font-size: 17px;
+    }
+
+    .Botoes-Inicio{
+        margin-top: 30px;
+        gap: 12px;
+    }
+
+    .Botao{
+        width: 160px;
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .Secao{
+        padding: 25px 15px;
+    }
+
+    .Secao h2{
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .Sobre-Conteudo{
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .Sobre-Texto{
+        width: 100%;
+    }
+
+    .Sobre-Texto h2{
+        font-size: 28px;
+    }
+
+    .Sobre-Texto p{
+        font-size: 14px;
+    }
+
+    .Sobre-Foto{
+        width: 100%;
+        max-width: 350px;
+        padding: 10px;
+    }
+
+    .Sobre-Foto img{
+        height: 200px;
+    }
+
+    .Ferramentas{
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px 10px;
+        gap: 25px 10px;
+    }
+
+    .Ferramenta img{
+        width: 45px;
+        height: 45px;
+    }
+
+    .Ferramenta p{
+        font-size: 12px;
+    }
+
+    .Projetos-Container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 12px;
+    }
+
+    .Projeto-Imagem{
+        height: 115px;
+    }
+
+    .Projeto h3{
+        font-size: 14px;
+    }
+
+    .Projeto a{
+        font-size: 12px;
+    }
+
+    .Projeto p{
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .Inicio h1{
+        font-size: 27px;
+    }
+
+    .Secao{
+        padding: 20px 12px;
+    }
+
+    .Projetos-Container{
+        gap: 25px 8px;
+    }
+
+    .Projeto-Imagem{
+        height: 95px;
+    }
+}
