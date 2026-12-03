@@ -233,37 +233,6 @@ h2{
     max-width: 300px;
 }
 
-@media screen and (max-width: 900px) {
-    .Inicio{
-        min-height: 80vh;
-    }
-
-    .Inicio-Conteudo{
-        min-height: 42px;
-    }
-
-    .Inicio h1{
-        font-size: 42px;
-    }
-
-    .Secao{
-        padding: 30px;
-    }
-
-    .Sobre-Conteudo{
-        gap: 205px;
-    }
-
-    .Sobre-Foto{
-       height: 220px;
-    }
-
-    .Ferramentas{
-        grid-template-columns: repeat(4, 1fr);
-        gap: 35px 20px;
-    }
-
-}
 
 @media screen and (max-width: 1280px) {
     .Inicio{
